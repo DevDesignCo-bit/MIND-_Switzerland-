@@ -7,6 +7,8 @@
   <title>Trainieren Sie Ihr Gehirn mit Mind+ · Mind+</title>
   <link rel="icon" href="logo.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="confirmation.css">
+  <script src="confirmation.js" defer></script>
 </head>
 <body>
   <div class="site">
@@ -16,15 +18,15 @@
     </header>
     <main>
       <div class="hero-art">
-        <img src="hero-de.png" width="390" height="900" alt="Ein Mann mit einem Smartphone. Erinnerung, Tempo, Logik und Fokus." fetchpriority="high">
+        <img src="hero-de.png" width="387" height="449" alt="Ein Mann mit einem Smartphone. Erinnerung, Tempo, Logik und Fokus." fetchpriority="high">
       </div>
       <h1 class="headline">Trainieren Sie Ihr Gehirn mit Mind+</h1>
       <div class="offer">
-        <a class="cta" href="https://mindp.co/KdQE" aria-describedby="price">Per SMS kaufen</a>
+        <a class="cta" href="confirmation.html" data-open-confirmation aria-haspopup="dialog" aria-controls="purchase-confirmation" aria-describedby="price">Per SMS kaufen</a>
         <p class="price" id="price">9.90 CHF pro SMS (einmalig)</p>
       </div>
       <div class="disclaimer">
-        <p>Mit Mind+ trainieren Sie Ihr Gedächtnis, Ihre Konzentration und Ihr logisches Denken mit kurzen Übungen. Senden Sie die vorausgefüllte SMS an 911. Sie zahlen einmalig 9.90 CHF und erhalten 30 Tage Zugang zu Mind+. Es handelt sich nicht um ein Abo. Der Betrag wird über Ihre Mobilfunkrechnung abgerechnet oder von Ihrem Prepaid-Guthaben abgezogen.</p>
+        <p>Mit Mind+ trainieren Sie Ihr Gedächtnis, Ihre Konzentration und Ihr logisches Denken mit kurzen Übungen. Senden Sie MIND an 911. Sie zahlen einmalig 9.90 CHF und erhalten 30 Tage Zugang zu Mind+. Es handelt sich nicht um ein Abo. Der Betrag wird über Ihre Mobilfunkrechnung abgerechnet oder von Ihrem Prepaid-Guthaben abgezogen.</p>
         <p>Mit dem Kauf bestätigen Sie, dass Sie mindestens 18 Jahre alt und Inhaberin oder Inhaber des Mobilfunkkontos sind oder die ausdrückliche Erlaubnis der kontoinhabenden Person haben.</p>
         <p>Kundendienst: <a href="tel:+41225180470">+41 22 518 04 70</a> · <a href="mailto:schweiz@mob.support">schweiz@mob.support</a></p>
         <p>Anbieter: MOBYRION SAS, 8. Arrondissement, Paris, Frankreich.</p>
@@ -34,5 +36,21 @@
       <nav aria-label="Weitere Informationen"><a href="https://pwintegrations.github.io/mind-plus/terms.html">AGB</a><a href="impressum.html">Impressum</a><a href="faq.html">FAQ</a><a href="kontakt.html">Kontakt</a></nav>
     </footer>
   </div>
+
+  <dialog class="confirmation-dialog" id="purchase-confirmation" aria-labelledby="confirmation-title" aria-describedby="confirmation-command confirmation-price confirmation-access">
+    <a class="confirmation-close" href="index.html" data-close-confirmation aria-label="Schlie&szlig;en">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </a>
+    <img class="confirmation-logo" src="logo.png" width="62" height="13" alt="Mind+">
+    <h2 id="confirmation-title" tabindex="-1" autofocus>Kauf per SMS</h2>
+    <p class="confirmation-command" id="confirmation-command">Senden Sie<br><strong>MIND</strong> an <strong>911</strong></p>
+    <p class="confirmation-price" id="confirmation-price">9.90 CHF &middot; Einmalige Zahlung</p>
+    <p class="confirmation-access" id="confirmation-access">30 Tage Zugang &middot; Kein Abo</p>
+    <a class="cta confirmation-sms" id="open-confirmation-sms" href="sms:911?body=MIND">SMS &ouml;ffnen</a>
+    <div class="confirmation-support">
+      <p>SMS- und Datenkosten gem&auml;ss Ihrem Mobilfunktarif.</p>
+      <p>MOBYRION SAS &middot; <a href="tel:+41225180470">+41 22 518 04 70</a></p>
+    </div>
+  </dialog>
 </body>
 </html>
