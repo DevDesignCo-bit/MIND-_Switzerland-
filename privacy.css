@@ -1,0 +1,6 @@
+/* Keep the new privacy title and language links separate on small screens. */
+@media (max-width:480px) {
+ .privacy-page .legal-header { flex-wrap:wrap; row-gap:12px; }
+ .privacy-page .legal-back { flex:0 0 100%; }
+ .privacy-page .legal-languages { margin-left:auto; }
+}
